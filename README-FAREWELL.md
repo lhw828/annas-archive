@@ -38,10 +38,16 @@ Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL
   - annas-archive.org => annas-archive.li
   - annas-archive.li => PGP 公钥与 annas-archive.gl
   - annas-archive.gl => annas-archive.pk 与 annas-archive.gd
-- **最后的源码**：最后一份完整的 git 源码树以种子（torrent magnet link）的形式发布。
+- **最后的源码**：最后一份完整的 git 源码树以种子（[torrent magnet link](magnet:?xt=urn:btih:84bfda3c4f62613f2ca2fb4865e185b91ed4fb27&dn=annas-archive-repo-2026-12-16&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=udp%3A%2F%2Fd40969.acod.regrucolo.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker810.xyz%3A11450%2Fannounce&tr=https%3A%2F%2Ftracker.aburaya.live%3A443%2Fannounce)）的形式发布。
 - **关于名称**：公告郑重请求，如果你决定托管他们的代码或数据，请不要使用 "Anna's Archive" 这个名字；任何未经上述公钥签名、却自称是 Anna's Archive 的沟通，都是骗子。
 
-> 以上为中文译文，如与原文有出入，以逐字照录的英文原文为准（见 [English](#english) 部分）。公告原文中 "torrent magnet link" 处为一个超链接，本页不臆造其地址，仅按原文照录。
+最后一份完整源码树的磁力链接（magnet，可直接复制）：
+
+```text
+magnet:?xt=urn:btih:84bfda3c4f62613f2ca2fb4865e185b91ed4fb27&dn=annas-archive-repo-2026-12-16&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=udp%3A%2F%2Fd40969.acod.regrucolo.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker810.xyz%3A11450%2Fannounce&tr=https%3A%2F%2Ftracker.aburaya.live%3A443%2Fannounce
+```
+
+> 以上为中文译文，如与原文有出入，以逐字照录的英文原文为准（见 [English](#english) 部分）。公告原文中 "torrent magnet link" 处为一个超链接，本页已补上其真实地址。
 
 ### 二、惋惜
 
@@ -100,7 +106,7 @@ Here is the announcement, reproduced verbatim:
 > - annas-archive.li => PGP public key and annas-archive.gl
 > - annas-archive.gl => annas-archive.pk and annas-archive.gd
 >
-> The last full git tree of our source code can be found here: torrent magnet link.
+> The last full git tree of our source code can be found here: [torrent magnet link](magnet:?xt=urn:btih:84bfda3c4f62613f2ca2fb4865e185b91ed4fb27&dn=annas-archive-repo-2026-12-16&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=udp%3A%2F%2Fd40969.acod.regrucolo.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker810.xyz%3A11450%2Fannounce&tr=https%3A%2F%2Ftracker.aburaya.live%3A443%2Fannounce).
 >
 > Please do not use the name Anna's Archive if you decide to host our code or data. Without any official communications signed by the public key above, anyone claiming to be Anna's Archive is a fraudster.
 >
@@ -115,8 +121,14 @@ Key points, summarized:
 - **Donations:** donation channels are mostly locked too. Monthly donations barely covered the servers; a small amount of savings will go toward long-term preservation. Donations cannot be refunded, and existing memberships will be honored if operations can ever resume.
 - **Verifying official messages:** future official messages from Anna will be signed with the PGP public key above, reproduced verbatim.
 - **Chain of official attestations:** see the four lines quoted above.
-- **Source code:** the last full git tree was released as a torrent magnet link (the original text links the words "torrent magnet link"; the address is not reproduced here).
+- **Source code:** the last full git tree was released as a [torrent magnet link](magnet:?xt=urn:btih:84bfda3c4f62613f2ca2fb4865e185b91ed4fb27&dn=annas-archive-repo-2026-12-16&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=udp%3A%2F%2Fd40969.acod.regrucolo.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker810.xyz%3A11450%2Fannounce&tr=https%3A%2F%2Ftracker.aburaya.live%3A443%2Fannounce). The raw magnet URI is reproduced below for easy copying.
 - **The name:** the team asks that you not use the name "Anna's Archive" if you host their code or data, and warns that anyone claiming to be Anna's Archive without signed communications is a fraudster.
+
+Raw magnet URI of the last full source tree:
+
+```text
+magnet:?xt=urn:btih:84bfda3c4f62613f2ca2fb4865e185b91ed4fb27&dn=annas-archive-repo-2026-12-16&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=udp%3A%2F%2Fd40969.acod.regrucolo.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker810.xyz%3A11450%2Fannounce&tr=https%3A%2F%2Ftracker.aburaya.live%3A443%2Fannounce
+```
 
 ### 2. A Moment of Regret
 
